@@ -1,0 +1,27 @@
+{
+  "name": "ci-cd-learning",
+  "version": "1.0.0",
+  "description": "Simple CI/CD implementation using GitHub Actions",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dzakidp/ci-cd-learning.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/dzakidp/ci-cd-learning/issues"
+  },
+  "homepage": "https://github.com/dzakidp/ci-cd-learning#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
+  }
+}
